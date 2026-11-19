@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-FAQ) | [Čeština](cs-FAQ) | [Deutsch](de-FAQ) | [Español](es-FAQ) | [فارسی](fa-FAQ) | [Français](fr-FAQ) | [हिन्दी](hi-FAQ) | [Bahasa Indonesia](id-FAQ) | [Italiano](it-FAQ) | [日本語](ja-FAQ) | [한국어](ko-FAQ) | [Nederlands](nl-FAQ) | [Polski](pl-FAQ) | [Português](pt-FAQ) | [Русский](ru-FAQ) | [Svenska](sv-FAQ) | [ไทย](th-FAQ) | [Türkçe](tr-FAQ) | [Українська](uk-FAQ) | [Tiếng Việt](vi-FAQ) | [中文](zh-FAQ)
+
+---
+
 # FAQ
 
 Short answers to the questions that come up most. Each one links to the page with

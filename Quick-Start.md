@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-Quick-Start) | [Čeština](cs-Quick-Start) | [Deutsch](de-Quick-Start) | [Español](es-Quick-Start) | [فارسی](fa-Quick-Start) | [Français](fr-Quick-Start) | [हिन्दी](hi-Quick-Start) | [Bahasa Indonesia](id-Quick-Start) | [Italiano](it-Quick-Start) | [日本語](ja-Quick-Start) | [한국어](ko-Quick-Start) | [Nederlands](nl-Quick-Start) | [Polski](pl-Quick-Start) | [Português](pt-Quick-Start) | [Русский](ru-Quick-Start) | [Svenska](sv-Quick-Start) | [ไทย](th-Quick-Start) | [Türkçe](tr-Quick-Start) | [Українська](uk-Quick-Start) | [Tiếng Việt](vi-Quick-Start) | [中文](zh-Quick-Start)
+
+---
+
 # Quick Start
 
 This is the adoption checklist: how to vendor **VDLiveUpdate (VDLU)** into a

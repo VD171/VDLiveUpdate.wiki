@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-Reboot-Handling) | [Čeština](cs-Reboot-Handling) | [Deutsch](de-Reboot-Handling) | [Español](es-Reboot-Handling) | [فارسی](fa-Reboot-Handling) | [Français](fr-Reboot-Handling) | [हिन्दी](hi-Reboot-Handling) | [Bahasa Indonesia](id-Reboot-Handling) | [Italiano](it-Reboot-Handling) | [日本語](ja-Reboot-Handling) | [한국어](ko-Reboot-Handling) | [Nederlands](nl-Reboot-Handling) | [Polski](pl-Reboot-Handling) | [Português](pt-Reboot-Handling) | [Русский](ru-Reboot-Handling) | [Svenska](sv-Reboot-Handling) | [ไทย](th-Reboot-Handling) | [Türkçe](tr-Reboot-Handling) | [Українська](uk-Reboot-Handling) | [Tiếng Việt](vi-Reboot-Handling) | [中文](zh-Reboot-Handling)
+
+---
+
 # Reboot Handling
 
 The whole point of VDLU is to update a module without re-flashing it, and, wherever possible, without rebooting at all. Most files in a module can be replaced while the device is running. A few genuinely cannot, because the kernel or the zygote process has already mapped them and will not notice a change until the next boot.

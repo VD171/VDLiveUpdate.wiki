@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-Producer) | [Čeština](cs-Producer) | [Deutsch](de-Producer) | [Español](es-Producer) | [فارسی](fa-Producer) | [Français](fr-Producer) | [हिन्दी](hi-Producer) | [Bahasa Indonesia](id-Producer) | [Italiano](it-Producer) | [日本語](ja-Producer) | [한국어](ko-Producer) | [Nederlands](nl-Producer) | [Polski](pl-Producer) | [Português](pt-Producer) | [Русский](ru-Producer) | [Svenska](sv-Producer) | [ไทย](th-Producer) | [Türkçe](tr-Producer) | [Українська](uk-Producer) | [Tiếng Việt](vi-Producer) | [中文](zh-Producer)
+
+---
+
 # Producer
 
 The **producer** is the PC / release side of VDLU: the small set of tools that turn a finished module tree into a signed, content-addressed feed the device can update from. Nothing here runs on the phone. These tools run on your release machine (or, for the parts that are safe to, in CI).
@@ -148,7 +152,3 @@ vdlu-gc ./feed --keep-last 3 --apply    # then delete
 ```
 
 For the full worked example of adopting VDLU into a module, see [[Quick Start]]. For the on-wire shape of everything the producer emits, see [[Feed Format]]. For the reasoning behind the key handling and what is kept out of the feed, see [[Security and Trust Model]].
-
----
-
-> _This page was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [[Contributing]]._

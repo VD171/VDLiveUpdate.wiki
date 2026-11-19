@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-Security-and-Trust-Model) | [Čeština](cs-Security-and-Trust-Model) | [Deutsch](de-Security-and-Trust-Model) | [Español](es-Security-and-Trust-Model) | [فارسی](fa-Security-and-Trust-Model) | [Français](fr-Security-and-Trust-Model) | [हिन्दी](hi-Security-and-Trust-Model) | [Bahasa Indonesia](id-Security-and-Trust-Model) | [Italiano](it-Security-and-Trust-Model) | [日本語](ja-Security-and-Trust-Model) | [한국어](ko-Security-and-Trust-Model) | [Nederlands](nl-Security-and-Trust-Model) | [Polski](pl-Security-and-Trust-Model) | [Português](pt-Security-and-Trust-Model) | [Русский](ru-Security-and-Trust-Model) | [Svenska](sv-Security-and-Trust-Model) | [ไทย](th-Security-and-Trust-Model) | [Türkçe](tr-Security-and-Trust-Model) | [Українська](uk-Security-and-Trust-Model) | [Tiếng Việt](vi-Security-and-Trust-Model) | [中文](zh-Security-and-Trust-Model)
+
+---
+
 # Security and Trust Model
 
 VDLU updates a module in place, over the network, as root. That is a lot of power pointed at a file that comes from a feed, so the whole engine is built on a single assumption:

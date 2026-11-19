@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-Engine) | [Čeština](cs-Engine) | [Deutsch](de-Engine) | [Español](es-Engine) | [فارسی](fa-Engine) | [Français](fr-Engine) | [हिन्दी](hi-Engine) | [Bahasa Indonesia](id-Engine) | [Italiano](it-Engine) | [日本語](ja-Engine) | [한국어](ko-Engine) | [Nederlands](nl-Engine) | [Polski](pl-Engine) | [Português](pt-Engine) | [Русский](ru-Engine) | [Svenska](sv-Engine) | [ไทย](th-Engine) | [Türkçe](tr-Engine) | [Українська](uk-Engine) | [Tiếng Việt](vi-Engine) | [中文](zh-Engine)
+
+---
+
 # Engine
 
 The engine is the device side of VDLU: the part that runs on the phone, decides what changed, downloads it, and applies it. It is a single POSIX shell script, `engine/update.sh`, plus a tiny signature checker, `engine/vdlu-verify`. Both are vendored into the host module at `<module>/vdlu/` and run by root.

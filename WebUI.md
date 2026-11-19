@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-WebUI) | [Čeština](cs-WebUI) | [Deutsch](de-WebUI) | [Español](es-WebUI) | [فارسی](fa-WebUI) | [Français](fr-WebUI) | [हिन्दी](hi-WebUI) | [Bahasa Indonesia](id-WebUI) | [Italiano](it-WebUI) | [日本語](ja-WebUI) | [한국어](ko-WebUI) | [Nederlands](nl-WebUI) | [Polski](pl-WebUI) | [Português](pt-WebUI) | [Русский](ru-WebUI) | [Svenska](sv-WebUI) | [ไทย](th-WebUI) | [Türkçe](tr-WebUI) | [Українська](uk-WebUI) | [Tiếng Việt](vi-WebUI) | [中文](zh-WebUI)
+
+---
+
 # WebUI
 
 VDLU ships an optional drop-in WebUI widget: a small "Updates" panel for a KernelSU or APatch root-manager WebUI. It gives a user a Check button, an Update now button, a live progress toast with cancel, a reboot banner, and a settings panel, all without the user ever touching a terminal.

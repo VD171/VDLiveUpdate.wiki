@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-Feed-Format) | [Čeština](cs-Feed-Format) | [Deutsch](de-Feed-Format) | [Español](es-Feed-Format) | [فارسی](fa-Feed-Format) | [Français](fr-Feed-Format) | [हिन्दी](hi-Feed-Format) | [Bahasa Indonesia](id-Feed-Format) | [Italiano](it-Feed-Format) | [日本語](ja-Feed-Format) | [한국어](ko-Feed-Format) | [Nederlands](nl-Feed-Format) | [Polski](pl-Feed-Format) | [Português](pt-Feed-Format) | [Русский](ru-Feed-Format) | [Svenska](sv-Feed-Format) | [ไทย](th-Feed-Format) | [Türkçe](tr-Feed-Format) | [Українська](uk-Feed-Format) | [Tiếng Việt](vi-Feed-Format) | [中文](zh-Feed-Format)
+
+---
+
 # Feed Format
 
 The **feed** is what VDLU serves over the wire and what the device updates from. It is a plain static directory, servable by anything (GitHub Pages, a rsync target, a `file://` path):
@@ -147,7 +151,3 @@ The reasoning behind the trust-root exclusion is expanded in [[Security and Trus
 `delete[]` tells the device which paths to remove, so a file dropped between releases does not linger on-device as an orphan. It is computed by passing `--prev <previous manifest.json>` to `vdlu-pack`: a path that was in the previous release and is not in the current one becomes a delete entry.
 
 The important rule: **excluded paths are never emitted as deletes, even with `--prev`.** Every previous path is run through the same exclusion predicate used when walking the tree. If a `--prev` points at an older manifest that still listed now-excluded paths (a stray `baseline.json`, `META-INF/*`, a keyring entry, and so on), those paths are **not** turned into delete entries. An excluded path was never feed content, so it is not VDLU's to delete, and the device is never ordered to remove a file that was not served through the feed. This is what keeps the exclusion list from ever doubling back as a destructive instruction.
-
----
-
-> _This page was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [[Contributing]]._

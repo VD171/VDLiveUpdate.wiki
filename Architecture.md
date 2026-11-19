@@ -1,3 +1,7 @@
+**Languages:** English | [العربية](ar-Architecture) | [Čeština](cs-Architecture) | [Deutsch](de-Architecture) | [Español](es-Architecture) | [فارسی](fa-Architecture) | [Français](fr-Architecture) | [हिन्दी](hi-Architecture) | [Bahasa Indonesia](id-Architecture) | [Italiano](it-Architecture) | [日本語](ja-Architecture) | [한국어](ko-Architecture) | [Nederlands](nl-Architecture) | [Polski](pl-Architecture) | [Português](pt-Architecture) | [Русский](ru-Architecture) | [Svenska](sv-Architecture) | [ไทย](th-Architecture) | [Türkçe](tr-Architecture) | [Українська](uk-Architecture) | [Tiếng Việt](vi-Architecture) | [中文](zh-Architecture)
+
+---
+
 # Architecture
 
 VDLU has two sides joined by one thing in the middle. On the PC, the [[Producer]] turns a module tree into a signed, content-addressed feed. On the device, the [[Engine]] reads that feed, works out what changed, and applies it. The seam between them is the **signed manifest plus the blob store** (the [[Feed Format]]). Nothing else crosses the gap.
@@ -93,7 +97,3 @@ Most files can be swapped while the module is live, so VDLU applies them immedia
 ## The fail-closed trust posture
 
 The feed is the only thing that crosses from the PC to the device, so the engine treats every byte of it as hostile. `validate_plan()` runs in the DIFF phase, before any download, and rejects the entire manifest on any malformed field. Signature verification uses an embedded `ed25519-mini` (no `openssl` on the device), the private key never touches a device or CI, and the `hardened` profile is fail-closed by inversion so a corrupted profile value can never silently accept an unsigned feed. The full model, the two profiles, and the threats each one answers are in [[Security and Trust Model]].
-
----
-
-> _This wiki was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [[Contributing]]._
